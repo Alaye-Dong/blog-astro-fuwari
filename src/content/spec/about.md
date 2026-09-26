@@ -6,17 +6,17 @@ updated: 2025-08-24
 # About
 
 ## 👋 Hi, I'am Alaye Dong!
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Alaye-Dong.Alaye-Dong"/>
 
-我是一名计算机科学与技术在读本科生，目前我在学习研究 Web 前后端、大模型。如果你有如何想和我的探讨的事情，我会非常乐意与你交流，你可以通过联系我。
-
-> - 📖 I’m currently studying ***CS*** 💻 in university
-> - 🌱 I’m currently learning ***Embedded Developing***, ***Web Developing***
-> - 🤔 I’m looking for help with ***"How to learn CS well"***
-> - 🤩 I like ***digital technology*** 📱, ***photography*** 📸
-> - 🖼️ My photographs page: **[AlayeVast 500px](https://500px.com.cn/AlayeVast)**
-> - 📰 My blog site: **https://blog.alayedong.cn**
-> - 📧 Email:[alayevast@outlook.com](mailto:alayevast@outlook.com)
-> - 🗃️ Github:[Alaye-Dong](https://github.com/Alaye-Dong)
+- 💼 I'm currently **looking for new opportunities** (Full-stack / Agent Developer)
+- 🎓 I recently graduated with a degree in ***CS*** 💻
+- 🌱 I’m currently learning ***Agent Engineering***, ***Web Developing***
+- 🤔 I’m looking for help with ***"How to learn Agent well"***
+- 🤩 I like ***digital technology*** 📱, ***photography*** 📸
+- 🖼️ My photographs page: **[AlayeVast 500px](https://500px.com.cn/AlayeVast)**
+- 📰 My blog site: **https://blog.alayedong.cn**
+- 📧 Email:[alayevast@outlook.com](mailto:alayevast@outlook.com)
+- 🗃️ Github:[Alaye-Dong](https://github.com/Alaye-Dong)
 
 ## 🎖️ Awards
 
