@@ -13,7 +13,7 @@
         data-lang="zh-CN"
         crossorigin="anonymous"
         async>
-    </script>
+</script>
 </section>
 
 <script>
